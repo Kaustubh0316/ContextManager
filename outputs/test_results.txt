@@ -1,0 +1,49 @@
+test_boundary_case (test_ctxkit.SafeContextTests)
+Test handling of an empty file. ... ok
+test_invalid_case (test_ctxkit.SafeContextTests)
+Test cleanup when an exception occurs. ... ok
+test_timer_exception_propagation (test_ctxkit.SafeContextTests)
+Test that Timer allows exceptions when returning False. ... ok
+test_timer_exception_suppression (test_ctxkit.SafeContextTests)
+Test that Timer suppresses exceptions when returning True. ... ok
+test_timer_normal_execution (test_ctxkit.SafeContextTests)
+Test that Timer records start and end times. ... ok
+test_typical_case (test_ctxkit.SafeContextTests)
+Test normal file creation and cleanup. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+
+[CREATE] Temporary directory created:
+/var/folders/4y/8ty6v8194q749zvzzcpgnj600000gn/T/tmp0tt6qtzj
+[ENTER] Entered temporary directory
+[RESTORE] Original directory restored
+[CLEANUP] Temporary directory deleted
+
+[CREATE] Temporary directory created:
+/var/folders/4y/8ty6v8194q749zvzzcpgnj600000gn/T/tmpmghrlg5t
+[ENTER] Entered temporary directory
+[RESTORE] Original directory restored
+[CLEANUP] Temporary directory deleted
+
+[START] Exception Propagation Test
+[TIMER] Exception Propagation Test: 0.000001 seconds
+[EXCEPTION] ValueError: Test exception
+[END] Exception Propagation Test
+
+[START] Exception Suppression Test
+[TIMER] Exception Suppression Test: 0.000001 seconds
+[EXCEPTION] ValueError: Suppressed exception
+[END] Exception Suppression Test
+
+[START] Normal Timer Test
+[TIMER] Normal Timer Test: 0.000001 seconds
+[END] Normal Timer Test
+
+[CREATE] Temporary directory created:
+/var/folders/4y/8ty6v8194q749zvzzcpgnj600000gn/T/tmpja8261kt
+[ENTER] Entered temporary directory
+[RESTORE] Original directory restored
+[CLEANUP] Temporary directory deleted
